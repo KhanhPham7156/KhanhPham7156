@@ -3,12 +3,17 @@
   <p>Computer Science Student · Aspiring Backend & DevOps Engineer</p>
   <p>Ho Chi Minh City, Vietnam</p>
   <p>
-    <a href="mailto:phamsonggiakhanh2@gmail.com">Email</a> ·
-    <a href="https://www.facebook.com/khanh.pham.7156">Facebook</a> ·
-    <a href="https://www.instagram.com/iga_kahn.206">Instagram</a>
+    <a href="mailto:phamsonggiakhanh2@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://www.facebook.com/khanh.pham.7156">
+      <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    </a>
+    <a href="https://www.instagram.com/iga_kahn.206">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
   </p>
 </div>
-
 ---
 
 ### About Me
