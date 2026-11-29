@@ -1,16 +1,43 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hi, I'm Khanh Pham</h1>
+  <p>Computer Science Student · Aspiring Backend & DevOps Engineer</p>
+  <p>Ho Chi Minh City, Vietnam</p>
+  <p>
+    <a href="mailto:phamsonggiakhanh2@gmail.com">Email</a> ·
+    <a href="https://www.facebook.com/khanh.pham.7156">Facebook</a> ·
+    <a href="https://www.instagram.com/iga_kahn.206">Instagram</a>
+  </p>
+</div>
 
-<!--
-**KhanhPham7156/KhanhPham7156** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### About Me
+- Computer Science student based in **Ho Chi Minh City, Vietnam**
+- Focused on **Backend Development** and **DevOps**
+- Experienced in building backend services and full-stack applications with **Java** and **Spring Boot**
+- Currently deepening my knowledge in **system design, relational databases, and containerized deployment workflows**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech Stack
+- **Languages:** Java, TypeScript, JavaScript, HTML, CSS
+- **Backend & Frameworks:** Spring Boot, Spring Data JPA
+- **Databases:** PostgreSQL, MySQL
+- **DevOps & Tools:** Docker, Docker Compose, Git, GitHub, Maven, IntelliJ IDEA, VS Code
+
+---
+
+### Featured Projects
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[Finance Tracker](https://github.com/KhanhPham7156/Finance-Tracker)** | Full-stack personal finance management platform for tracking accounts, income, expenses, budgets, and multi-device sessions | Java 21, Spring Boot, PostgreSQL, Docker, React, TypeScript |
+| **[Drag and Drop Game](https://github.com/KhanhPham7156/Drag-and-Drop-Game)** | Online word-puzzle game platform featuring an admin dashboard (role-based approval, room & level management, real-time leaderboard) and player lobby | Java 21, Spring Boot, MySQL, JavaScript, HTML/CSS |
+| **[Chess](https://github.com/KhanhPham7156/Chess)** | Desktop chess application supporting Player vs. Player and Player vs. Bot powered by the Stockfish engine | Java, Java Swing, Stockfish |
+
+---
+
+### GitHub Stats
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=KhanhPham7156&show_icons=false&theme=tokyonight&hide_border=true" alt="KhanhPham7156's GitHub stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhanhPham7156&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
