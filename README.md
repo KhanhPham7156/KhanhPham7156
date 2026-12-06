@@ -42,6 +42,6 @@
 
 ### GitHub Stats
 <div align="center">
-  <img height="165em" src="https://github-readme-statsssss.vercel.app/api?username=KhanhPham7156&show_icons=false&theme=tokyonight&hide_border=true" alt="KhanhPham7156's GitHub stats" />
-  <img height="165em" src="https://github-readme-statsssss.vercel.app/api/top-langs/?username=KhanhPham7156&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165em" src="https://github-readme-statsssss.vercel.app/api?username=KhanhPham7156&show_icons=false&theme=tokyonight&hide_border=true&v=2" alt="KhanhPham7156's GitHub stats" />
+  <img height="165em" src="https://github-readme-statsssss.vercel.app/api/top-langs/?username=KhanhPham7156&layout=compact&theme=tokyonight&hide_border=true&v=2" alt="Top Languages" />
 </div>
